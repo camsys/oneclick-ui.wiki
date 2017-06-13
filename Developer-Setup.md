@@ -20,6 +20,8 @@ You may need to install node.js first.
 
 `sudo npm install -g bower`
 
-`bower install`
+`bower install` 
 
-`grunt serve` (to test if it's working)
+If asked to specify a version of angular, install the latest version (This was last tested with 1.6.4)
+
+`grunt serve --force` (to test if it's working). There may be errors, but as long as a browser opens to a blank page, you are ok.
