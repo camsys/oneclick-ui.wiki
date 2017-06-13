@@ -32,4 +32,4 @@ rails s
 
 4.  
 
-`grunt serve --environment=JTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
+`grunt serve --environment=UTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
