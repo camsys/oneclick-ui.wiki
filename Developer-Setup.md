@@ -31,3 +31,5 @@ If asked to specify a version of angular, install the latest version (This was l
 rails s
 
 4.  
+
+`grunt serve --environment=JTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
