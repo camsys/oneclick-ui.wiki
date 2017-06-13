@@ -10,7 +10,7 @@ You may need to install node.js first.
 
 `brew install node`
 
-`sudo gem install haml`
+`sudo gem install haml` (Tested with haml 4.0.7: haml 5 will not work)
 
 `sudo gem install compass`
 
