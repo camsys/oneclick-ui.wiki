@@ -25,3 +25,9 @@ You may need to install node.js first.
 If asked to specify a version of angular, install the latest version (This was last tested with 1.6.4)
 
 `grunt serve --force` (to test if it's working). There may be errors, but as long as a browser opens to a blank page, you are ok.
+
+3. Run your rails server on port 3000
+
+rails s
+
+4.  
