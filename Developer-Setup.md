@@ -4,6 +4,7 @@ git clone https://github.com/camsys/oneclick-ui.git
 ```
 
 ## 2. Install Dependencies
+`cd oneclick-ui` All the following commands should be run from the root of the project directory
 
 `brew install node`
 
