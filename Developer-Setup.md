@@ -28,9 +28,9 @@ rails s
 ```
 
 ## 4.  Grunt Serve
-
-`grunt serve --environment=UTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
-
+```
+grunt serve --environment=UTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force
+```
 ### Explanation of Terms
 * environment: determines which brand to use e.g., UTA, GTC, etc.
 * host: use QA for local testing
