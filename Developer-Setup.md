@@ -1,16 +1,13 @@
-1. Clone The Project
+## 1. Clone The Project
+```
+git clone https://github.com/camsys/oneclick-ui.git
+```
 
-`git clone <uuu>`
-
-2. 
-
-Although the app doesn't use ruby, build process requires haml rubygem installed.
-
-You may need to install node.js first. 
+## 2. Install Dependencies
 
 `brew install node`
 
-`sudo gem install haml -v 4.0.7` (Tested with haml 4.0.7: haml 5 will not work)
+`sudo gem install haml -v 4.0.7` (Tested with haml 4.0.7: haml 5 will NOT work)
 
 `sudo gem install compass`
 
@@ -24,12 +21,14 @@ You may need to install node.js first.
 
 If asked to specify a version of angular, install the latest version (This was last tested with 1.6.4)
 
-`grunt serve --force` (to test if it's working). There may be errors, but as long as a browser opens to a blank page, you are ok.
+##3. Run your rails server on port 3000
 
-3. Run your rails server on port 3000
-
+```
 rails s
+```
 
-4.  
+##4.  Grunt Serve
 
 `grunt serve --environment=UTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
+
+Explanation of Terms
