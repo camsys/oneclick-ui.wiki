@@ -21,14 +21,19 @@ git clone https://github.com/camsys/oneclick-ui.git
 
 If asked to specify a version of angular, install the latest version (This was last tested with 1.6.4)
 
-##3. Run your rails server on port 3000
+## 3. Run your rails server on port 3000
 
 ```
 rails s
 ```
 
-##4.  Grunt Serve
+## 4.  Grunt Serve
 
 `grunt serve --environment=UTA --host=QA --port=9914 --livereload=3573 --localhost=127.0.0.1:3000 --force`
 
-Explanation of Terms
+### Explanation of Terms
+* environment: determines which brand to use e.g., UTA, GTC, etc.
+* host: use QA for local testing
+* port: which port should the front-end be served from?
+* localhost: the location of your backend server
+* force: ignore warnings
