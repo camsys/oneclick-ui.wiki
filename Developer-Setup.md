@@ -6,7 +6,7 @@ git clone https://github.com/camsys/oneclick-ui.git
 ## 2. Install Dependencies
 `cd oneclick-ui` All the following commands should be run from the root of the project directory
 
-`brew install node`
+`brew install node@8` Later versions can interfere with running Grunt.
 
 `sudo gem install haml -v 4.0.7` (Tested with haml 4.0.7: haml 5 will NOT work)
 
