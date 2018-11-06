@@ -20,7 +20,7 @@ git clone https://github.com/camsys/oneclick-ui.git
 
 `bower install` 
 
-If asked to specify a version of angular, install the latest version (This was last tested with 1.6.4)
+If asked to specify a version of angular, install the latest version (This was last tested with 1.7.5)
 
 ## 3. Run your rails server on port 3000
 
